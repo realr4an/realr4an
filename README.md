@@ -46,19 +46,22 @@ If you want to learn more about my work, check out my portfolio:
 <details>
   <summary><b>📊 GitHub Stats</b></summary>
   <br/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=realr4an&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=realr4an&show_icons=true&hide_border=true&layout=compact&langs_count=8"/>
+  <p align="center">
+    <img height="180em" alt="Duncan's GitHub statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=realr4an&theme=github" />
+    <img height="180em" alt="Duncan's repositories by language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=realr4an&theme=github" />
+  </p>
 </details>
 
 <details>
   <summary><b>🔥 GitHub Streak</b></summary>
   <br/>
-  <img
+  <p align="center">
+    <img
       title="🔥 GitHub Streak Stats"
       alt="realr4an's streak"
       src="https://github-readme-streak-stats-eight.vercel.app/?user=realr4an&hide_border=true&short_numbers=true"
     />
-  </a>
+  </p>
 </details>
 
 
