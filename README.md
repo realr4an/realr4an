@@ -9,10 +9,10 @@
   <img src="https://komarev.com/ghpvc/?username=realr4an&label=Profile%20views&color=0e75b6&style=flat" alt="realr4an" />
 </p>
 
-I'm a **Data Science graduate**, **AI Engineer**, and **Full Stack Developer** based in Dortmund, Germany.  
+I'm a **Data Science graduate**, **Junior AI Solution Consultant**, and **Full Stack Developer** based in Dortmund, Germany.  
 I enjoy creating intelligent, data-driven applications that connect research and real-world problems.  
 
-Currently, I'm working as an **AI Engineer at EPG Ehrhardt Partner Group**, developing intelligent applications and bringing AI solutions into real-world business processes.  
+Currently, I'm working as a **Junior AI Solution Consultant at EPC – Ehrhardt + Partner Consulting GmbH**, the consulting division of EPG, where I develop intelligent applications and bring AI solutions into real-world business processes.  
 My interests include **Machine Learning**, **MLOps**, and **secure AI deployment**, focusing on transforming prototypes into production ready systems that are explainable and reliable.
 
 Outside of work, I love exploring new tech stacks, designing intuitive interfaces, and integrating AI into end-to-end applications.  
@@ -23,7 +23,7 @@ If you want to learn more about my work, check out my portfolio:
 
 ### 🧠 About Me
 - 🎓 Graduated with a **B.Sc. in Data Science** from FH Dortmund  
-- 💼 Working as an **AI Engineer at EPG Ehrhardt Partner Group**  
+- 💼 Working as a **Junior AI Solution Consultant at EPC – Ehrhardt + Partner Consulting GmbH**, the consulting division of EPG  
 - 💻 Experience with **Python, Java, TensorFlow, React, and SQL**  
 - 🚀 Exploring **LLMs, Reinforcement Learning, and Generative AI**  
 - 🤝 Open to collaboration on AI-driven research or open-source projects  
