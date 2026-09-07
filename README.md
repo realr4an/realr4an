@@ -12,7 +12,7 @@
 I'm a **Data Science graduate**, **Junior AI Solution Consultant**, and **Full Stack Developer** based in Dortmund, Germany.  
 I enjoy creating intelligent, data-driven applications that connect research and real-world problems.  
 
-Currently, I'm working as a **Junior AI Solution Consultant at EPC Ehrhardt + Partner Consulting GmbH**, the consulting division of EPG, where I develop intelligent applications and bring AI solutions into real-world business processes.  
+Since **June 1, 2026**, I've been working as a **Junior AI Solution Consultant at EPC Ehrhardt + Partner Consulting GmbH**, the consulting division of EPG, where I develop intelligent applications and bring AI solutions into real-world business processes.  
 My interests include **Machine Learning**, **MLOps**, and **secure AI deployment**, focusing on transforming prototypes into production ready systems that are explainable and reliable.
 
 Outside of work, I love exploring new tech stacks, designing intuitive interfaces, and integrating AI into end-to-end applications.  
@@ -23,7 +23,7 @@ If you want to learn more about my work, check out my portfolio:
 
 ### 🧠 About Me
 - 🎓 Graduated with a **B.Sc. in Data Science** from FH Dortmund  
-- 💼 Working as a **Junior AI Solution Consultant at EPC Ehrhardt + Partner Consulting GmbH**, the consulting division of EPG  
+- 💼 Working as a **Junior AI Solution Consultant at EPC Ehrhardt + Partner Consulting GmbH** since June 1, 2026  
 - 💻 Experience with **Python, Java, TensorFlow, React, and SQL**  
 - 🚀 Exploring **LLMs, Reinforcement Learning, and Generative AI**  
 - 🤝 Open to collaboration on AI-driven research or open-source projects  
