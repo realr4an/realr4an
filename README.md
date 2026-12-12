@@ -1,74 +1,44 @@
-## Hey there 👋, I'm [Duncan Scholle!](https://github.com/realr4an)
+# Duncan Scholle
 
-[![LinkedIn Badge](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/duncanscholle/)
-[![Instagram Badge](https://img.shields.io/badge/-Instagram-e4405f?style=flat-square&logo=Instagram&logoColor=white)](https://instagram.com/realr4an)
-[![Discord Badge](https://img.shields.io/badge/-Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/realr4an)
+**AI Engineering · Applied AI · AI Systems & Infrastructure**
 
-### Glad to see you here!  
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=realr4an&label=Profile%20views&color=0e75b6&style=flat" alt="realr4an" />
-</p>
+I build end-to-end AI systems, from data preparation and model training to inference and deployment. As a Junior AI Solutions Consultant, I design and implement solutions for international clients and advise teams on technical feasibility, performance and operating costs.
 
-I'm a **Data Science graduate**, **Junior AI Solution Consultant**, and **Full Stack Developer** based in Dortmund, Germany.  
-I enjoy creating intelligent, data-driven applications that connect research and real-world problems.  
+[Portfolio and CV](https://realr4an.github.io/me/) · [GitHub](https://github.com/realr4an) · [LinkedIn](https://www.linkedin.com/in/duncan-scholle-21549731a/)
 
-Currently, I'm working as a **Junior AI Solution Consultant at EPC Ehrhardt + Partner Consulting GmbH**, the consulting division of EPG, where I develop intelligent applications and bring AI solutions into real-world business processes.  
-My interests include **Machine Learning**, **MLOps**, and **secure AI deployment**, focusing on transforming prototypes into production ready systems that are explainable and reliable.
+## What I do
 
-Outside of work, I love exploring new tech stacks, designing intuitive interfaces, and integrating AI into end-to-end applications.  
-If you want to learn more about my work, check out my portfolio:  
-➡️ **[realr4an.github.io/me](https://realr4an.github.io/me/)**  
+I train specialist neural networks, fine-tune existing models and combine foundation models, compact networks and classical algorithms. I own the engineering around the models, including input processing, interfaces, system integration and inference benchmarks. I also evaluate new models, frameworks, hardware and infrastructure independently and share the results with the teams I work with.
 
----
+## Core expertise
 
-### 🧠 About Me
-- 🎓 Graduated with a **B.Sc. in Data Science** from FH Dortmund  
-- 💼 Working as a **Junior AI Solution Consultant at EPC Ehrhardt + Partner Consulting GmbH**, the consulting division of EPG  
-- 💻 Experience with **Python, Java, TensorFlow, React, and SQL**  
-- 🚀 Exploring **LLMs, Reinforcement Learning, and Generative AI**  
-- 🤝 Open to collaboration on AI-driven research or open-source projects  
-- 💬 Reach me via **[Discord](https://discord.com/users/realr4an)** or **[LinkedIn](https://www.linkedin.com/in/duncanscholle/)**  
+| Area | Work |
+| --- | --- |
+| AI and model engineering | Training and transfer learning with PyTorch and TensorFlow/Keras, data augmentation, hyperparameter tuning, calibration and evaluation on held-out data |
+| Computer vision and image processing | Classification, detection, OCR and video analysis with OpenCV and neural models, plus real-time processing, segmentation and pose estimation in prototypes |
+| Generative and multimodal AI | Local model serving, LLM and VLM integration, structured document extraction, and RAG with embeddings and vector retrieval |
+| AI systems and infrastructure | Hybrid pipelines, software architecture, system integration, ONNX and GPU inference, plus Docker Compose and Linux for cloud and on-premises environments |
+| Performance and deployment | Cross-platform inference benchmarks, deployment proofs of concept with Kubernetes and Helm, and evaluations of NVIDIA DGX Spark (ARM64), TensorRT, quantisation and edge computing |
 
----
+## How I build AI systems
 
-### ⚙️ Languages and Tools
-<code><img height="27" src="https://raw.githubusercontent.com/github/explore/master/topics/python/python.png" alt="Python"></code>
-<code><img height="27" src="https://raw.githubusercontent.com/github/explore/master/topics/java/java.png" alt="Java"></code>
-<code><img height="27" src="https://raw.githubusercontent.com/github/explore/master/topics/react/react.png" alt="React"></code>
-<code><img height="27" src="https://raw.githubusercontent.com/github/explore/master/topics/javascript/javascript.png" alt="JavaScript"></code>
-<code><img height="27" src="https://raw.githubusercontent.com/github/explore/master/topics/tensorflow/tensorflow.png" alt="TensorFlow"></code>
-<code><img height="27" src="https://raw.githubusercontent.com/github/explore/master/topics/sql/sql.png" alt="SQL"></code>
-<code><img height="27" src="https://raw.githubusercontent.com/github/explore/master/topics/git/git.png" alt="Git"></code>
-<code><img height="27" src="https://raw.githubusercontent.com/github/explore/master/topics/terminal/terminal.png" alt="Terminal"></code>
+I start with the operating requirements and the data available at inference time. Where relevant, I compare a classical baseline, a compact model and a foundation model before choosing what to train, fine-tune or combine. I then evaluate the whole pipeline on representative data and benchmark it on the target hardware. Accuracy, latency, throughput, resource use and operating costs guide the design.
 
----
+## Selected projects and research
 
-<details>
-  <summary><b>📊 GitHub Stats</b></summary>
-  <br/>
-  <p align="center">
-    <img height="180em" alt="Duncan's GitHub statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=realr4an&theme=github" />
-    <img height="180em" alt="Duncan's repositories by language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=realr4an&theme=github" />
-  </p>
-</details>
+- **GIDE · Bachelor’s thesis** — Trained a compact PyTorch classifier, tested robustness to web transformations, calibrated confidence scores and integrated local ONNX inference into a Manifest V3 extension.
+- **[AI Image Detector](https://github.com/realr4an/AI-Image-Detector)** — Compared MobileNetV2 and ResNet50 with a two-stage YOLO/ResNet50 pipeline. Implemented held-out evaluation and Grad-CAM in Streamlit.
+- **[Ollama Redis RAG Stack](https://github.com/realr4an/ollama-redis-rag-stack)** — Built a self-hosted document pipeline with FastAPI, namespace-scoped Redis vector retrieval, source passages and latency metrics. Includes Docker Compose and Helm deployment files.
+- **[Deepfake Detection](https://github.com/realr4an/Deepfake-Detection)** — Built reproducible dataset preparation with deterministic sampling, provenance metadata and SHA-256 hashes. DVC tracks data and model artefacts.
+- **[League of Legends Minimap Tracker](https://github.com/realr4an/LeagueOfLegendsMinimapTracker)** — Built a live screen-analysis prototype with OpenCV, Hough circles and SSIM. Five public CSV exports contain 18,380 position records.
+- **[ENBIS 2025 conference contribution](https://conferences.enbis.org/event/63/contributions/948/)** — Co-authored work on GAMLSS metamodels and uncertainty bands for order-picking simulations.
 
-<details>
-  <summary><b>🔥 GitHub Streak</b></summary>
-  <br/>
-  <p align="center">
-    <img
-      title="🔥 GitHub Streak Stats"
-      alt="realr4an's streak"
-      src="https://github-readme-streak-stats-eight.vercel.app/?user=realr4an&hide_border=true&short_numbers=true"
-    />
-  </p>
-</details>
+## Technology stack
 
+- **Models and imaging** — Python, PyTorch, TensorFlow/Keras, OpenCV, YOLO, ONNX Runtime
+- **Services and deployment** — FastAPI, REST, Redis, SQL, Docker Compose, Linux, Kubernetes, Helm
+- **Software development** — Java, C#, JavaScript/TypeScript, Git and automated testing
 
----
+## Current interests
 
-<div align="center">
-
-### 💡 "Data is just potential, intelligence makes it meaningful."
-
-</div>
+Hardware-aware deployment for compact models, evaluating open-weight vision-language models and building reliable multimodal workflows.
